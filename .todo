@@ -1,0 +1,13 @@
+// TO DO:
+// This files contains quickly pasted code snippets that solve
+// poorly documented issues - if at all.
+// This file should ideally be empty
+
+rm pw & ph
+
+add update changeSet to ResolutionSelect
+
+homogenize MultiColourBoxes method structure with ColourBoxes
+
+// limit mouseIsPressed to the canvas
+mouseIsPressed &= mouseX >= 0 && mouseX < width && mouseY >= 0 && mouseY < height;
